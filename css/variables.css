@@ -23,30 +23,16 @@
     
     --colorBorder: #E8D285;
 
-    
-
-
-    /* --colorBgMain: #F8EDCA; */
-    /* --colorBgComplementary: #0038A8; */
-    /* --colorBgNav: #E8D285; */
-    /* --colorBgGrey: #D3D3D3; */
-    /* --colorBgRed: #FD4C61; */
-
     --fontMain: Arial, sans-serif;
     --fontList: 'Lexend Exa', sans-serif;
 
     --borderRadius: 0.5rem;
 
-
-    /* Neo-Grotesque */
     --fontMain: Inter, Roboto, 'Helvetica Neue', 'Arial Nova', 'Nimbus Sans', Arial, sans-serif;
 
-    /* Humanist */
     --fontHeader: Seravek, 'Gill Sans Nova', Ubuntu, Calibri, 'DejaVu Sans', source-sans-pro, sans-serif;
 
-    /* Industrial */
     --fontNav: Bahnschrift, 'DIN Alternate', 'Franklin Gothic Medium', 'Nimbus Sans Narrow', sans-serif-condensed, sans-serif;
 
-    /* Geometric Humanist */
     --fontList: Avenir, Montserrat, Corbel, 'URW Gothic', source-sans-pro, sans-serif;
 }

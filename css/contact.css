@@ -1,10 +1,12 @@
-/*  Contact page  */
 @import "styles.css";
 
 section {
   img {
     border: thin solid var(--colorMain);
     padding: 0.5rem;
+    width: 100%;
+    height: auto;
+    border-radius: var(--borderRadius);
   }
 
   address {
@@ -29,39 +31,66 @@ form {
 
     div {
       display: flex;
-      flex-direction: row;
-      align-items: center;
+      flex-direction: column;
+      align-items: flex-start;
       margin-bottom: 0.5rem;
-      gap: 0.5rem;
+      gap: 0.25rem;
 
       label {
-        flex-shrink: 0;
+        margin-bottom: 0.25rem;
       }
 
-      input {
-        flex: 1;
+      input,
+      textarea {
+        width: 100%;
       }
 
       #txtPersons {
-        flex: 0 0 auto;
+        width: auto;
         text-align: right;
       }
 
       textarea {
-        flex: 1;
+        height: 5rem;
       }
 
-      /* Further information field - label over textarea */
-      &:has(textarea) {
-        flex-direction: column;
-        align-items: flex-start;
+      @media only screen and (min-width: 768px) {
+        flex-direction: row;
+        align-items: center;
+        gap: 0.5rem;
 
         label {
-          margin-bottom: 0.25rem;
+          flex-shrink: 0;
+          min-width: 120px;
+          margin-bottom: 0;
+        }
+
+        input {
+          flex: 1;
+          min-width: 0;
+          width: auto;
+        }
+
+        #txtPersons {
+          flex: 0 0 auto;
         }
 
         textarea {
-          width: 100%;
+          width: auto;
+        }
+
+        &:has(textarea) {
+          flex-direction: column;
+          align-items: flex-start;
+
+          label {
+            min-width: auto;
+            margin-bottom: 0.25rem;
+          }
+
+          textarea {
+            width: 100%;
+          }
         }
       }
     }
@@ -74,12 +103,11 @@ form {
     border: none;
     font-size: 1.3rem;
     padding: 0.25rem 1.5rem;
-    margin: 0.5rem auto 0 auto;
-    display: block;
+    margin: 0.5rem 0 0 0;
   }
 }
 
-@media only screen and (min-width: 480px) {
+@media only screen and (min-width: 768px) {
   section {
     display: flex;
     gap: 1rem;
