@@ -1,0 +1,51 @@
+/*  Home page  */
+@import 'styles.css';
+
+
+/* screen has to be a minimum of 720px */
+@media only screen and (min-width: 720px) {
+    .image_text {
+        img {
+            float: right;
+            /* On screens wider than 720px: place image on the right, let text wrap around */
+            margin: 0 0 0.5rem 0.5rem;
+            /* Add spacing: bottom and left margins */
+            width: auto;
+            /* Keep the image's natural width */
+        }
+    }
+}
+
+
+    
+ul {
+    list-style: none;
+    padding: 0.5rem;
+
+    li {
+        font-family: var(--fontList);
+        color: var(--colorList);
+        font-weight: bold;
+        font-size: 1.1rem;
+        line-height: 1.5;
+    }
+}
+
+blockquote {
+    padding: 0.8rem 1rem;
+    border-radius: var(--borderRadius);
+    background-color: var(--colorBgQuote);
+    color: black;
+
+    > p:last-child {
+        padding-top: 0.5rem;
+        text-indent: 2rem;
+    }
+}
+
+@media only screen and (min-width: 480px) {
+    footer {
+        position: fixed;
+        /* so the footer "goes" to the bottom of the page, even if there is not enough content on the page to "push" it down */
+    }
+}

@@ -1,0 +1,97 @@
+/*  Contact page  */
+@import "styles.css";
+
+section {
+  img {
+    border: thin solid var(--colorMain);
+    padding: 0.5rem;
+  }
+
+  address {
+    font-style: normal;
+    display: grid;
+    gap: 1rem;
+    margin: 0.5rem 0 1rem 0;
+
+    > p > a {
+      text-decoration: none;
+      color: var(--colorLink);
+      font-weight: bold;
+    }
+  }
+}
+
+form {
+  fieldset {
+    border: thin solid var(--colorMain);
+    border-radius: var(--borderRadius);
+    padding: 0.5rem;
+
+    div {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      margin-bottom: 0.5rem;
+      gap: 0.5rem;
+
+      label {
+        flex-shrink: 0;
+      }
+
+      input {
+        flex: 1;
+      }
+
+      #txtPersons {
+        flex: 0 0 auto;
+        text-align: right;
+      }
+
+      textarea {
+        flex: 1;
+      }
+
+      /* Further information field - label over textarea */
+      &:has(textarea) {
+        flex-direction: column;
+        align-items: flex-start;
+
+        label {
+          margin-bottom: 0.25rem;
+        }
+
+        textarea {
+          width: 100%;
+        }
+      }
+    }
+  }
+
+  button {
+    background-color: var(--colorBgButton);
+    color: var(--colorButton);
+    border-radius: 1rem;
+    border: none;
+    font-size: 1.3rem;
+    padding: 0.25rem 1.5rem;
+    margin: 0.5rem auto 0 auto;
+    display: block;
+  }
+}
+
+@media only screen and (min-width: 480px) {
+  section {
+    display: flex;
+    gap: 1rem;
+
+    > div:nth-child(1) {
+      order: 2;
+      width: 50%;
+    }
+
+    > div:nth-child(2) {
+      order: 1;
+      width: 50%;
+    }
+  }
+}

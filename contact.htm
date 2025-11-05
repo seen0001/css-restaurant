@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/contact.css">
+
+    <title>Contact | Restaurant EK</title>
+</head>
+
+<body>
+    <header>
+        <h1>Restaurant EK</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html" title="Home page">Home</a></li>
+            <li><a href="menu.htm" title="Menu page">Menu</a></li>
+            <li><a href="contact.htm" title="Contact page">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <div>
+                <img src="restaurant_assets/img/map.jpg" alt="">
+            </div>
+            <div>
+                <address>
+                    <div id="postal-adress">
+                        <p>Guldbergsdage 29N</p>
+                        <p>2200 Copenhagen</p>
+                    </div>
+
+                    <p>Phone no.: <a href="tel:(+45) 20 82 53 70" title="Call us on the phone">20 82 53 70</a></p>
+                    <p>E-mail: <a href="mailto:info@restaurantek.dk" title="Send us an email">info@restaurantek.dk</a>
+                    </p>
+
+                </address>
+
+                <form id="frmContact">
+                    <fieldset>
+                        <legend>Contact form</legend>
+                        <div>
+                            <label for="txtFullName">Full name</label> <!-- txt because its a textbox -->
+                            <input type="text" id="txtFullName" required>
+                            <!-- when are we using name=""? (when using js, then its not needed. We need it when sending to backend)-->
+                        </div>
+
+                        <div>
+                            <label for="txtPhoneNumber">Phone no.</label>
+                            <input type="tel" id="txtPhoneNumber" name="txtPhoneNumber" pattern="\d{8}">
+                        </div>
+
+                        <div>
+                            <label for="txtEmail">E-mail </label>
+                            <input type="email" id="txtEmail" name="txtEmail" required>
+                        </div>
+
+                        <div>
+                            <label for="txtPersons">Persons</label>
+                            <input type="number" name="txtPersons" id="txtPersons" value="2" required min="1" max="20">
+                        </div>
+
+                        <div>
+                            <label for="txtDateTime">Date and time</label>
+                            <input type="datetime-local" id="txtDateTime" name="txtDateTime" required>
+                        </div>
+                        <div>
+                            <label for="txtFurtherInformation">Further information</label>
+                            <textarea id="txtFurtherInformation" name="txtFurtherInformation"></textarea>
+                        </div>
+
+                        <button type="submit">Send</button>
+                    </fieldset>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2021-2025 EK Development</p>
+    </footer>
+</body>
+
+</html>
